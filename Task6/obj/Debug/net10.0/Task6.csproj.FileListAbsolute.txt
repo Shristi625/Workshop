@@ -1,0 +1,14 @@
+D:\Appdev\workshop1\Workshop Task\Task6\bin\Debug\net10.0\Task6.exe
+D:\Appdev\workshop1\Workshop Task\Task6\bin\Debug\net10.0\Task6.deps.json
+D:\Appdev\workshop1\Workshop Task\Task6\bin\Debug\net10.0\Task6.runtimeconfig.json
+D:\Appdev\workshop1\Workshop Task\Task6\bin\Debug\net10.0\Task6.dll
+D:\Appdev\workshop1\Workshop Task\Task6\bin\Debug\net10.0\Task6.pdb
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.AssemblyInfoInputs.cache
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.AssemblyInfo.cs
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.csproj.CoreCompileInputs.cache
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.dll
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\refint\Task6.dll
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.pdb
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\Task6.genruntimeconfig.cache
+D:\Appdev\workshop1\Workshop Task\Task6\obj\Debug\net10.0\ref\Task6.dll
